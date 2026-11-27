@@ -1,0 +1,8 @@
+# GitHub Pages (Jekyll) settings for https://khyal-maker.github.io/verotv/
+title: VeroTV
+baseurl: /verotv
+url: https://khyal-maker.github.io
+markdown: kramdown
+exclude:
+  - publish.sh
+  - README.md
