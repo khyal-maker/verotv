@@ -6,6 +6,7 @@
   },
   "ios": {
     "minimumBuild": 1000000,
-    "latestBuild": 1000000
+    "latestBuild": 1000000,
+    "storeUrl": "https://apps.apple.com/app/id6839900099"
   }
 }
