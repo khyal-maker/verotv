@@ -17,7 +17,7 @@ Vero is a remote for the TVs in your home. It works over your Wi-Fi.
 3. In Vero, tap **Add a TV**. TVs that announce themselves appear under "On this network". If yours isn't listed, type its IP address and choose its type. The TV's IP address is usually under Settings → Network → Network status.
 4. Approve the pairing **on the TV**: type the code the TV shows into Vero, or choose **Allow** on the TV.
 
-**Try it without a TV:** add **Living Room (Demo TV)** from the Add a TV screen. It shows code 4F2A9C, and every control works against it.
+**Try it without a TV:** on the Add a TV screen, under **Try without a TV**, add the **Demo TV**. It shows code 4F2A9C, and every control works against it.
 
 ## Each kind of TV
 
