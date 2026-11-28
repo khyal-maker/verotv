@@ -14,10 +14,10 @@ Vero is a remote for the TVs in your home. It works over your Wi-Fi.
 
 1. Connect your phone to the **same Wi-Fi network** as your TV. Guest networks and some mesh or "AP isolation" settings keep devices apart; use the main network.
 2. Turn the TV on.
-3. In Vero, tap **Add a TV**. TVs that announce themselves appear under "On this network". If yours isn't listed, type its IP address and choose its type. The TV's IP address is usually under Settings → Network → Network status.
+3. In Vero, tap **Add a TV**. Your TV appears by itself; tap it. If it doesn't, tap **Add by IP address** and type the TV's address (usually under Settings → Network → Network status on the TV).
 4. Approve the pairing **on the TV**: type the code the TV shows into Vero, or choose **Allow** on the TV.
 
-**Try it without a TV:** on the Add a TV screen, under **Try without a TV**, add the **Demo TV**. It shows code 4F2A9C, and every control works against it.
+**Try it without a TV:** on the Add a TV screen, tap **No TV nearby? Try the demo**. It shows code 4F2A9C, and every control works against it.
 
 ## Each kind of TV
 
@@ -35,21 +35,21 @@ Vero is a remote for the TVs in your home. It works over your Wi-Fi.
 ## Can't find my TV?
 {: #cant-find-tv}
 
-Vero finds TVs on your home network. If none show up, Vero's **Add a TV** screen tells you what it noticed. Here is what each message means.
+Vero finds TVs on your home network. If none show up, Vero's **Add a TV** screen tells you in one line what it noticed. Here is what each message means and how to fix it.
 
-- **"This device isn't on Wi-Fi":** Vero can't reach TVs over mobile data. Join the same Wi-Fi network as your TV.
+- **"Connect to the same Wi-Fi as your TV":** Vero can't reach TVs over mobile data. Join the same Wi-Fi network as your TV.
 - **"A VPN is on":** a VPN sends your traffic away from home, so the TV can't be seen. Turn the VPN off while you use Vero, or turn on your VPN app's option to allow local network (LAN) access.
-- **"Your Wi-Fi didn't give this device an address":** the phone joined the Wi-Fi, but the router didn't hand it an address, so it can't talk to anything at home. Try these in order:
+- **"Your Wi-Fi isn't working on this device":** the phone joined the Wi-Fi, but the router didn't hand it an address, so it can't talk to anything at home. Try these in order:
   1. Turn Wi-Fi off and on, or forget the network and join it again.
   2. Android: open the network's settings and set **Privacy** to **Use device MAC**. iPhone: Settings → Wi-Fi → ⓘ next to your network → turn off **Private Wi-Fi Address**. Some routers refuse the random addresses phones use for privacy.
   3. Restart your router.
-- **"Allow Vero to find TVs" (iPhone):** turn on Settings → Privacy & Security → **Local Network** → Vero.
-- **"No TVs found yet":** check that:
+- **"Allow Local Network for Vero" (iPhone):** turn on Settings → Privacy & Security → **Local Network** → Vero.
+- **"No TV yet":** check that:
   - the TV is on (some TVs switch their network off in deep standby; wake them with their own remote);
   - the TV and phone are on the **same** network, not a guest network, an extender with its own name, or a separate 2.4 GHz / 5 GHz network;
   - your router doesn't have **AP isolation** or **client isolation** turned on.
 
-**Still nothing? Add the TV by its IP address.** Find it on the TV under Settings → Network → Network status (or About), for example 192.168.1.40. In Vero, enter it under **Or enter its IP address**, choose the TV type and tap **Add TV**.
+**Still nothing? Add the TV by its IP address.** Find it on the TV under Settings → Network → Network status (or About), for example 192.168.1.40. In Vero, tap **Add by IP address**, type it and tap **Add TV**. Vero works out what kind of TV it is.
 
 ## Common problems
 
